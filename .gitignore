@@ -1,0 +1,12 @@
+# bundled ffmpeg binary, copied at runtime
+bin/
+
+# python
+__pycache__/
+*.pyc
+
+# temp / test artifacts
+_*.py
+_*.mp4
+_*.log
+_*.json
